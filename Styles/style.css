@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+body {
+ background:rgba(22, 22, 23, 1) ;
+ color:rgba(255, 255, 255, 1) ;
+ -webkit-font-smoothing: antialiased;
+}
+
+body, input, button {
+
+ font-family:var(--font-primary);
+}
+
+html{
+   font-size:12px ;
+   scroll-behavior: smooth;
+}
+
+button {
+ cursor: pointer;
+}
+
+@font-face {
+  font-family:SF-Pro-Display-Semibold;
+  src: url(../fonts/SF-Pro-Display-Semibold.otf);
+}
+
+@font-face {
+  font-family: SF-Pro-Text-Regular;
+  src: url(../fonts/SF-Pro-Text-Regular.otf);
+}
+
+@font-face {
+  font-family: SF-Pro-Display-Medium;
+  src: url(../fonts/SF-Pro-Display-Medium.otf);
+}
+
+:root{
+  --color-primary:rgba(255, 255, 255, 1);
+  --color-secundary:rgba(0, 0, 0, 1);
+  --font-primary:SF-Pro-Text-Regular;
+  --font-secundary:SF-Pro-Display-Semibold;
+  --font-terciary:SF-Pro-Display-Medium;
+}
+
+/* Estilos Xerais */
+/* Header */
+  .header{
+width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .store{
+    width: 31px;
+    font-weight:400;
+  }
+
+  .a__header{
+    font-family: var(--font-primary);
+  }
+
+  .mac{
+    width: 24px;
+    font-weight:400;
+  }
+
+  .ipad{
+    width: 25px;
+    font-weight:400;
+  }
+
+  .iphone{
+    width: 39px;
+    font-weight:400;
+  }
+
+  .watch{
+width: 36px;
+font-weight:400;
+  }
+
+  .vision{
+    width: 35px;
+    font-weight:400;
+  }
+
+.airpods{
+  width: 44px;
+  font-weight:400;
+}
+
+.tv{
+  width: 65px;
+  font-weight:400;
+}
+
+.entretaiment{
+width: 73px;
+font-weight:400;
+}
+
+.accesories{
+  width: 63px;
+  font-weight:400;
+}
+
+.support{
+  width: 46px;
+  font-weight:400;
+}
+
+  .icon{
+    width: 12px;
+    gap: 2rem;
+  }
+
+.busca{
+  width: 14px;
+}
+
+.buscaecompra__header{
+  display: flex;
+ justify-content: space-around;
+ padding: 25px;
+ gap: 1rem;
+}
+
+.nav__header{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+}
+
+.a__header{
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+/* Main */
+
+.main{
+  background-color: var(--color-secundary);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero__main{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.video1{
+  display: flex;
+  justify-content: center;
+  align-items: centers;
+  text-align: center;
+  flex-direction: column;
+
+
+}
+
+.videoapple{
+  width: 286px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.h1__main{
+  width: 840px;
+  font-family: var(--font-secundary);
+font-size: 75px;
+font-weight: 600;
+text-align: center;
+
+}
+
+.video2{
+width: 1016px;
+
+}
+
+.videocreator{
+  width: 100%;
+}
+
+.p{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 120px;
+}
+
+.p1{
+  width: 954px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.p1__main{
+  width: 50%;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+@media (max-width:1024px){
+ .h1__main{
+    width: 460px;
+    font-family: var(--font-secundary);
+    font-size: 75px;
+    font-weight: 600;
+    text-align: center;
+    margin-right: 50px;
+}
+
+.videocreator {
+    width: 80%;
+}
+
+.videoapple {
+    width: 286px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 50px;
+}
+
+.p {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 120px;
+    margin-right: 50px;
+}
+}
+
+@media (max-width:768px) {
+  .videocreator {
+        width: 65%;
+        margin-left: 165px;
+    }
+
+
+}
+
+@media (max-width:426px) {
+  .header{
+      width: 100%;
+    display: flex;
+
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  }
